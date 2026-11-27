@@ -93,7 +93,7 @@ export default {
         },
         async getRadios() {
             try {
-                const response = await fetch('https://nl1.api.radio-browser.info/json/stations/search?limit=100&has_geo_info=true&hidebroken=true');
+                const response = await fetch('https://de1.api.radio-browser.info/json/stations/search?limit=100&has_geo_info=true&hidebroken=true');
                 const data = await response.json();
                 this.radios = data;
                 this.radios.forEach(radio => {
